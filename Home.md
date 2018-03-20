@@ -1,1 +1,1 @@
-Welcome to the ruby-libstorj wiki!
+#### Please see the [README](https://github.com/storj/ruby-libstorj) for now.
